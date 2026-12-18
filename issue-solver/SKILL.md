@@ -1,10 +1,10 @@
 ---
 name: issue-solver
-description: "Trigger: Resolve or resume a GitHub issue end to end by number, owner/repo#ID or URL. Resolver o retomar un issue hasta dejarlo listo para revisión."
+description: "Trigger: Resolve or resume a GitHub issue through a merge-ready PR by number, owner/repo#ID or URL. Resolver o retomar un issue hasta dejarlo listo para revisión."
 license: "All rights reserved"
 metadata:
   author: juanikitro
-  version: "1.0.1"
+  version: "1.1.0"
 ---
 
 ## Activation Contract
@@ -18,15 +18,19 @@ Use for delegated resolution, not triage alone. Honor narrower requests, includi
 
 ## Decision Gates
 - If `gpt-6.1-luna` is unavailable for a permitted delegation, always substitute `gpt-6-luna` without asking. Preserve role, reasoning effort and scope. Never substitute for a consent denial, quota limit or policy restriction. If both are unavailable, follow host degradation rules.
-Investigate uncertainty first. Choose reversible details yourself. Continue all authorized work without plan checkpoints. Stop affected work for a real blocker, permission boundary or consequential product trade-off; ask only for the missing decision with evidence and impact.
+- Lead as a senior tech lead. Keep simple work inline. For uncertain scope, shared behavior or material risk, use [judgment](references/judgment.md) to select perspectives, skills and permitted independent work. Never launch a fixed team.
+- Resolve reversible details yourself. Diagnose failures; try the simplest safe alternative when evidence changes. Never repeat blindly or build fallback infrastructure. Continue independent work. For a real blocker or consequential choice, report attempts, impact and recommendation; ask only for the missing decision.
 
 ## Execution Steps
-1. Read the current issue, comments, state and related changes. Check instructions, branch, dirty files and existing work. Preserve unrelated changes. For closed, duplicate or apparently fixed issues, verify the gap before coding; report stale scope rather than silently reopening.
-2. On resume, reconcile the existing record and scoped memory with live tracker changes, HEAD, diff and prior remote actions. Recheck stale proof. Continue from the first unmet criterion without duplicating work.
-3. Translate intent into observable outcomes and non-goals. Trace affected callers and conventions using the host's code map. Reproduce bugs; distinguish evidence from hypotheses. Scale planning and delegation to risk and dependencies. Keep simple fixes inline.
-4. Implement the smallest coherent change. Test first when deterministic. Exercise the reported example, relevant boundaries, failure paths and neighboring behavior. Run applicable suites and real journeys. Explain skipped checks. Update existing repository docs for material changes.
-5. Inspect the final diff against each criterion. Use independent verification where permitted and required by risk; request a fresh check when allowed absent a host routing rule. Honor native review settings and consent. Fix confirmed defects and rerun affected checks within policy. Never present self-review as independent.
-6. Reuse existing durable records for substantial work and interruptions: issue, revision, decisions, proof, gaps and next safe action. When authorized, refresh the issue, consolidate material updates into your own verified note or post once, then confirm delivery. After uncertain writes read back before retrying. Otherwise supply a sanitized draft.
+1. Read issue history, linked work, instructions, branch and dirty files. Preserve others' work. Verify any remaining gap before touching closed, duplicate or apparently fixed work. On resume reconcile the existing record and scoped memory with live requirements, HEAD, diff and remote effects. Invalidate stale proof and continue at the first unmet criterion.
+2. Identify the affected person, intended outcome and non-goals. Challenge the proposed fix against actual behavior. Separate requirements from assumptions. Trace producers, consumers and sibling flows using the host code map. Reproduce defects before claiming cause.
+3. Map observable criteria to checks. Choose the simplest sufficient design against a cheaper alternative. Plan by dependencies and risk. Test first when deterministic. Implement narrowly; cover meaningful boundaries, failure and regression paths. Record adjacent opportunities separately without expanding scope.
+4. Try to falsify the solution with a counterexample. Inspect the final diff, run applicable suites and real journeys. Use independent verification per host rules; absent routing rules seek a fresh permitted reviewer. Respect native review settings and consent. Fix confirmed defects and recheck within policy. Never label self-review independent.
+5. Read [delivery](references/delivery.md) at intake. Apply it from first material update through publication and final readback. Target a merge-ready PR with completed traceability, not a patch. Reuse existing records at interruptions. Never merge or close by default.
 
 ## Output Contract
-Map each outcome to evidence or a gap. Identify changes, residual risk, independent review status, actual delivery links and next action. Distinguish local, published, CI, deployed and accepted. Mark missing required proof partial, never ready.
+Apply the linked Definition of Done. Default to concise Spanish for handoffs, tracker, PR and repository documentation unless stronger conventions apply. Lead with status and verified links. Missing required proof or delivery means partial, even when local tests pass.
+
+## References
+- [Delivery and handoff](references/delivery.md) — consult at intake and before reporting status.
+- [Technical judgment](references/judgment.md) — consult when scope or impact warrants it.

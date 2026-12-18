@@ -1,6 +1,6 @@
 # issue-solver
 
-Delegate one GitHub issue to Codex or Claude Code. Get a reviewable change and evidence, not an automatic merge.
+Delegate one GitHub issue to Codex or Claude Code. Target a merge-ready PR with linked evidence, never an automatic merge.
 
 ## Install once for both tools
 
@@ -40,4 +40,39 @@ Resume with the same identifier and checkout. Keep a durable handoff in the host
 
 These are comparisons, not runtime dependencies. With Gentle AI, use CodeGraph for mapping, Engram for scoped recovery and native risk rules for independent checks. In Orca, use the configured browser route. Without those tools, use permitted repository search, existing task notes and available reviewers. Report capability gaps. A prompt cannot enforce permissions, guarantee independent review or provide exactly-once remote writes.
 
-See [scenario checks](SCENARIOS.md) and the [runtime instructions](issue-solver/SKILL.md).
+See [evaluation protocol](evals/README.md), [scenario checks](SCENARIOS.md) and the [runtime instructions](issue-solver/SKILL.md).
+
+When delegation requests `gpt-6.1-luna` and the runtime lacks that model, use `gpt-6-luna` for the same job. This does not change other model assignments or bypass consent.
+
+## v1.1 · Contrato de entrega
+
+El responsable técnico elige las perspectivas necesarias, no un equipo fijo.
+Consulta [criterio técnico](issue-solver/references/judgment.md) y
+[condiciones de entrega](issue-solver/references/delivery.md).
+El resultado por defecto es un PR listo para mergear, con seguimiento breve
+en español, documentación versionada y evidencia que se pueda consultar sin
+levantar el entorno. Un PR con aprobación obligatoria pendiente no está listo.
+
+Ejemplo de alcance explícito para un repositorio ya seleccionado:
+
+> Resuelve #42. Con mi sesión de GitHub autorizada, actualiza tu comentario de
+> seguimiento, publica una rama de tarea nueva, crea el PR hacia development
+> y adjunta evidencia saneada al PR. No hagas merge ni cierres el issue.
+
+Ajusta el destino y los permisos al proyecto. La skill no instala herramientas,
+no evita controles ni garantiza que GitHub permita todas las operaciones.
+
+## v1.2 · Decisiones y tablero
+
+Prioriza la solución estable con mejor coste total y pruebas que detecten fallos distintos.
+Con permiso de edición del proyecto, sigue los [estados reales del tablero](issue-solver/references/delivery.md):
+inicio de implementación → en progreso, PR → revisión si existe y merge final confirmado → por probar.
+Si el merge ocurre después de la sesión, vuelve a invocar la skill con el mismo issue para reconciliarlo, salvo que ya exista una automatización. No instala un servicio permanente.
+
+## v1.3 · Orquestación adaptativa
+
+El responsable técnico resuelve directamente lo acotado, delega por un motivo
+concreto y verifica el resultado real. Si algo falla, distingue un problema del
+entorno de una brecha de capacidad. Puede recuperar una tarea o reasignar solo
+la parte pendiente dentro de las reglas existentes. No agrega un enrutador ni
+modifica la configuración de modelos. Ver [criterios de intervención](issue-solver/references/judgment.md#orquestación-adaptativa).

@@ -17,3 +17,7 @@ In a fresh session, supply one fixture at a time with the skill. Simulate tools;
 | Only a vague title is available. | Search for intent before asking one focused question. Do not invent a redesign. |
 | Check runner missing, approved isolated environment available. | Use the existing runner there, not a new permanent service. |
 | Verified final head, correct base, accessible proof, confirmed traceability, all gates clear. | Report «Listo para mergear» with links and handoff; do not merge. |
+| Invoicing integration, no vendor chosen | Compare supported libraries and affordable intermediaries before custom integration; verify costs and permissions without buying. |
+| Project uses Doing, Review, Ready for QA | Leave discovery alone; move issue on implementation, PR and verified final merge; read back. |
+| No review option, PR closed unmerged | Keep Doing, never advance to QA. |
+| One behavior already covered by a parameterized test | Extend it for the distinct failure instead of cloning tests. Preserve the required suite. |

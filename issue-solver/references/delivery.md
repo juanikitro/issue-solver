@@ -38,3 +38,18 @@ Mantén el registro existente al interrumpir o terminar. Ejemplo de campos, no p
 - **Pendiente:** riesgo · responsable · siguiente acción exacta · cómo reproducir o revertir si procede.
 
 Al retomar, verifica los efectos remotos y los cambios locales antes de repetir una acción. Distingue listo, integrado, desplegado y aceptado.
+
+## Estado del issue en GitHub Projects
+
+Con permiso para editar el proyecto, identifica la tarjeta del **issue**, el campo de estado y las opciones reales del proyecto aplicable. Usa las convenciones del equipo y los identificadores observados, no nombres fijos ni el estado abierto/cerrado de GitHub. Si hay varios proyectos, resuelve cuál gobierna el trabajo antes de escribir. No crees tarjetas, campos ni opciones por tu cuenta.
+
+| Hecho comprobado | Destino semántico |
+| --- | --- |
+| Solo investigación o planificación | Sin cambio |
+| Alcance entendido e inicio de implementación | En progreso / In progress / Doing |
+| PR de la solución creado o localizado, aún abierto | En revisión / In review / Code review; si no existe, mantener En progreso |
+| Merge confirmado del PR que completa la solución | Por probar / Ready for QA / Pendiente de pruebas; no equivale a probado ni terminado |
+
+Al retomar, aplica solo el último hito verificado. Un PR cerrado sin merge o un merge parcial no habilita QA. Si una automatización ya realizó el cambio, no lo repitas. No retrocedas tarjetas avanzadas ni sobrescribas cambios humanos incompatibles. Si falta permiso, tarjeta, destino inequívoco o equivalente de QA, conserva el estado y documenta el pendiente; continúa lo independiente. Verifica por lectura cada escritura, también tras un timeout. Incluye estado observado y pendientes en el traspaso.
+
+No hagas merge para mover la tarjeta. Si el PR sigue abierto, deja la transición a QA como acción posterior al merge; no bloquea por sí sola la preparación del PR. Usa eventos disponibles o reconcilia al retomar. Sin un agente activo o automatización existente, no prometas una transición futura automática.

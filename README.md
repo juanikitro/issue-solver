@@ -61,3 +61,10 @@ Ejemplo de alcance explícito para un repositorio ya seleccionado:
 
 Ajusta el destino y los permisos al proyecto. La skill no instala herramientas,
 no evita controles ni garantiza que GitHub permita todas las operaciones.
+
+## v1.2 · Decisiones y tablero
+
+Prioriza la solución estable con mejor coste total y pruebas que detecten fallos distintos.
+Con permiso de edición del proyecto, sigue los [estados reales del tablero](issue-solver/references/delivery.md):
+inicio de implementación → en progreso, PR → revisión si existe y merge final confirmado → por probar.
+Si el merge ocurre después de la sesión, vuelve a invocar la skill con el mismo issue para reconciliarlo, salvo que ya exista una automatización. No instala un servicio permanente.

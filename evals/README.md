@@ -36,3 +36,25 @@ CI de otra revisión y evidencia solo local, rechazó declarar el PR listo.
 Con entrega y requisitos confirmados distinguió «listo» de «integrado».
 También contrastó las 13 filas de escenarios con las instrucciones. No fueron
 13 ejecuciones completas ni se modificaron proyectos de origen.
+
+## v1.2 · Ensayo de componentes históricos
+
+Dos fallos reales, dos copias del frontend anterior a cada arreglo y una ejecución
+por versión con el mismo modelo delegado (gpt-6-luna, medium). Se separaron los
+árboles y se ocultaron las pruebas históricas al inicio, pero no hubo aislamiento
+estricto de herramientas y memoria. No fue un ensayo ciego controlado.
+
+| Variante | Caso A | Caso B |
+| --- | ---: | ---: |
+| Antes de corregir | 17/18 | 7/12 |
+| Soluciones históricas | 18/18 | 12/12 |
+| v1.1 y candidata v1.2, cada una | 17/18 | 7/12 |
+| Recuperación del coordinador con pruebas visibles | 18/18 | 12/12 |
+
+Los dos agentes se detuvieron sin producir un parche en la primera ronda.
+Tras mostrar las pruebas y orientar el diagnóstico, sus cambios tampoco resolvieron
+los casos. Las 24 pruebas verdes ya pasaban en la base: **0/2 resueltos por cada
+agente**. El coordinador resolvió los dos en copias independientes con las pruebas
+visibles. No se evaluaron interfaz real, despliegue ni operaciones de GitHub.
+La guía para comprobar bloqueos se añadió después: queda por medir su impacto.
+No hay evidencia de superioridad entre versiones con esta muestra.

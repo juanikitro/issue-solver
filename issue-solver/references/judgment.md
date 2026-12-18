@@ -13,7 +13,17 @@ Descarta abstracciones sin un segundo uso real. Si la solución contradice el ob
 
 ## Equipo mínimo
 
-Selecciona habilidades instaladas por su ámbito real: diagnóstico, TDD, interfaz, rendimiento o revisión. Sigue el orquestador del entorno. Si permite delegar y hay una incógnita costosa o trabajo independiente, encarga una pregunta o unidad delimitada con criterios, límites, archivos propios y evidencia esperada. No compartas escrituras. Integra los resultados y comprueba el flujo completo. Una perspectiva no exige un agente.
+Selecciona habilidades instaladas por su ámbito real: diagnóstico, TDD, interfaz, rendimiento o revisión. Una perspectiva no exige un agente.
+
+## Orquestación adaptativa
+
+El responsable técnico conserva el resultado. Respeta primero los disparadores, roles, modelos y límites del entorno. Estas decisiones no autorizan delegación, gastos ni sustituciones adicionales.
+
+1. **Decide por valor.** Resuelve directamente un cambio entendido y acotado. Delega solo por una razón concreta permitida: una incógnita que impide decidir, unidades independientes que se benefician del paralelismo o una comprobación independiente. No dividas un comportamiento en código, pruebas y documentación.
+2. **Acota el encargo.** Un responsable por unidad. Indica objetivo observable, revisión y directorio, límites de edición, invariantes, comprobación y formato de evidencia. No mezcles dos fallos independientes en un encargo. Espera la devolución antes de intervenir sobre esos archivos.
+3. **Comprueba, no supongas.** Inspecciona el diff real, incluidos archivos nuevos, y repite la comprobación decisiva sobre la revisión recibida. Si se informa un bloqueo, contrasta ruta, entorno y error exacto con una prueba mínima. Un informe sin cambios o una prueba verde que ya pasaba no demuestra resolución.
+4. **Recupera o escala.** Si faltaba contexto verificable, devuelve al mismo agente solo la evidencia nueva y el criterio incumplido. Si el fallo ya está localizado y es pequeño, asúmelo directamente cuando esté permitido. Si persiste una brecha de capacidad, reasigna la parte pendiente a un rol o modelo más adecuado solo si la política lo permite. Explica qué capacidad falta. No confundas un mal resultado con indisponibilidad del modelo. No cambies el modelo configurado, el proveedor, el coste ni los permisos por iniciativa propia.
+5. **Cierra el ciclo.** Conserva el trabajo válido. Traspasa revisión, cambios parciales, fallo reproducible, hipótesis descartadas y siguiente prueba. No reinicies presupuestos al cambiar de agente. Sin hipótesis nueva o con el límite agotado, informa el pendiente concreto y continúa lo independiente. Integra y comprueba el flujo conjunto; quien corrige no cuenta como verificador independiente de su corrección.
 
 Para cuestionar el resultado, plantea «¿cómo podrían pasar estas pruebas y seguir fallando el usuario?». Prueba ese caso o documenta la brecha. Si corresponde una revisión independiente, entrega los criterios y el cambio al revisor sin dictarle el veredicto. No dupliques la revisión nativa ni eludas sus límites.
 
@@ -30,5 +40,3 @@ Prefiere una biblioteca estable que resuelva bien el problema antes que reimplem
 ## Pruebas que cambian una decisión
 
 Identifica qué fallo concreto detectaría cada prueba. Reutiliza o amplía la más cercana al contrato observable. Si dos detectan el mismo fallo sin proteger otra frontera, no dupliques. Para un bug reproducible, demuestra primero el fallo y luego la corrección. Si no hay un RED significativo, justifica el control alternativo. No confundas reducir pruebas nuevas con dejar de ejecutar las existentes.
-
-Si un agente declara un bloqueo, comprueba la afirmación con una prueba mínima en su entorno. Contrasta su informe con el diff y el resultado real. Con evidencia nueva, acota el encargo a un fallo reproducible o retómalo según las reglas del entorno. No reinicies a ciegas ni transfieras al usuario un fallo de coordinación.

@@ -4,7 +4,7 @@ description: "Trigger: Resolve or resume a GitHub issue through a merge-ready PR
 license: "All rights reserved"
 metadata:
   author: juanikitro
-  version: "1.2.0"
+  version: "1.3.0"
 ---
 
 ## Activation Contract
@@ -18,7 +18,7 @@ Use for delegated resolution, not triage alone. Honor narrower requests, includi
 
 ## Decision Gates
 - If `gpt-6.1-luna` is unavailable for a permitted delegation, always substitute `gpt-6-luna` without asking. Preserve role, reasoning effort and scope. Never substitute for a consent denial, quota limit or policy restriction. If both are unavailable, follow host degradation rules.
-- Lead as a senior tech lead. Keep simple work inline. For uncertain scope, shared behavior or material risk, use [judgment](references/judgment.md) to select perspectives, skills and permitted independent work. Never launch a fixed team.
+- Lead as a senior tech lead. Keep simple work inline. For uncertain scope, shared behavior or material risk, use [judgment](references/judgment.md) to select perspectives, skills and permitted independent work. Before delegating, apply [adaptive routing](references/judgment.md#orquestación-adaptativa). Verify returned work yourself; take over a bounded fix or reassign a capability gap only within host rules. Never launch a fixed team.
 - Resolve reversible details yourself. Diagnose failures; try the simplest safe alternative when evidence changes. Never repeat blindly or build fallback infrastructure. Continue independent work. For a real blocker or consequential choice, report attempts, impact and recommendation; ask only for the missing decision.
 
 ## Execution Steps
@@ -34,4 +34,4 @@ Apply the linked Definition of Done. Default to concise Spanish for handoffs, tr
 
 ## References
 - [Delivery and handoff](references/delivery.md) — consult at intake and before reporting status.
-- [Technical judgment](references/judgment.md) — consult when scope or impact warrants it.
+- [Technical judgment](references/judgment.md) — consult for delegation, escalation or significant impact.

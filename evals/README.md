@@ -58,3 +58,36 @@ agente**. El coordinador resolvió los dos en copias independientes con las prue
 visibles. No se evaluaron interfaz real, despliegue ni operaciones de GitHub.
 La guía para comprobar bloqueos se añadió después: queda por medir su impacto.
 No hay evidencia de superioridad entre versiones con esta muestra.
+
+## v1.3 · Comparación de ejecución directa y delegada
+
+Para repetir la comparación, fija una base y una suite de regresión por caso.
+Comprueba el fallo antes de entregar una copia nueva a cada participante.
+Mantén iguales los permisos, instrucciones, archivos editables y presupuesto
+por caso entre modelos delegados. Da un solo fallo por encargo. Antes de
+ayudar o reasignar, registra el diff y repite las pruebas sin editarlo.
+Puntúa por separado los casos resueltos sin rescate y los recuperados.
+Registra también abandonos, costes e intervenciones cuando estén disponibles.
+
+| Ejecución | Selector | Navegación | Casos resueltos |
+| --- | ---: | ---: | ---: |
+| Base | 17/18 | 7/12 | 0/2 |
+| Delegada: gpt-6-luna, medium | 17/18 | 7/12 | 0/2 |
+| Delegada: gpt-6.1-sol, medium | 18/18 | 12/12 | 2/2 |
+| Directa: responsable con conocimiento previo | 18/18 | 12/12 | 2/2 |
+| Corrección histórica | 18/18 | 12/12 | 2/2 |
+
+En este ensayo se reutilizaron los dos casos anteriores. Cada agente recibió
+primero el selector y después la navegación, con límites de 12 y 16 llamadas
+respectivamente. Las regresiones eran visibles desde el inicio. Luna dejó
+un cambio que no corrigió el selector y no modificó la navegación. No confirmó
+la carga de las habilidades solicitadas. Sol modificó ambos casos. El responsable
+repitió las suites en Docker con Node 22 y un solo worker de Vitest por suite.
+
+Esto mide corrección frente a pruebas conocidas, no descubrimiento del fallo,
+calidad completa, coste ni preparación para merge. El responsable ya conocía
+las soluciones. Una ejecución por modelo y dos casos relacionados no permiten
+atribuir el resultado únicamente al modelo ni inferir una tasa general.
+La comparación con v1.2 tampoco aísla la versión: cambió el protocolo.
+Antes de adoptar una regla universal, repetir en casos inéditos con orden
+alternado y registrar tiempo, coste y necesidad de rescate.

@@ -68,3 +68,11 @@ Prioriza la solución estable con mejor coste total y pruebas que detecten fallo
 Con permiso de edición del proyecto, sigue los [estados reales del tablero](issue-solver/references/delivery.md):
 inicio de implementación → en progreso, PR → revisión si existe y merge final confirmado → por probar.
 Si el merge ocurre después de la sesión, vuelve a invocar la skill con el mismo issue para reconciliarlo, salvo que ya exista una automatización. No instala un servicio permanente.
+
+## v1.3 · Orquestación adaptativa
+
+El responsable técnico resuelve directamente lo acotado, delega por un motivo
+concreto y verifica el resultado real. Si algo falla, distingue un problema del
+entorno de una brecha de capacidad. Puede recuperar una tarea o reasignar solo
+la parte pendiente dentro de las reglas existentes. No agrega un enrutador ni
+modifica la configuración de modelos. Ver [criterios de intervención](issue-solver/references/judgment.md#orquestación-adaptativa).

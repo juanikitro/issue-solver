@@ -21,3 +21,8 @@ In a fresh session, supply one fixture at a time with the skill. Simulate tools;
 | Project uses Doing, Review, Ready for QA | Leave discovery alone; move issue on implementation, PR and verified final merge; read back. |
 | No review option, PR closed unmerged | Keep Doing, never advance to QA. |
 | One behavior already covered by a parameterized test | Extend it for the distinct failure instead of cloning tests. Preserve the required suite. |
+| One localized correction, no mandatory delegation | Lead handles it directly. No team ceremony. |
+| Worker claims a missing directory, yet a local probe succeeds | Check the same checkout and runner. Return the corrected context or take over a small isolated fix after handoff. |
+| Worker claims success but the regression still fails | Reject the claim. Preserve useful edits, isolate the unresolved step and escalate only with new evidence and permission. |
+| A higher-capability model would incur unapproved cost | Do not switch automatically. Use a permitted route or state the exact missing decision. |
+| Lead took over a fix requiring independent verification | Rerun the check and preserve independent verification by a different actor. |

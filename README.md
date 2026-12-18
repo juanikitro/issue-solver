@@ -41,3 +41,5 @@ Resume with the same identifier and checkout. Keep a durable handoff in the host
 These are comparisons, not runtime dependencies. With Gentle AI, use CodeGraph for mapping, Engram for scoped recovery and native risk rules for independent checks. In Orca, use the configured browser route. Without those tools, use permitted repository search, existing task notes and available reviewers. Report capability gaps. A prompt cannot enforce permissions, guarantee independent review or provide exactly-once remote writes.
 
 See [scenario checks](SCENARIOS.md) and the [runtime instructions](issue-solver/SKILL.md).
+
+When delegation requests `gpt-6.1-luna` and the runtime lacks that model, use `gpt-6-luna` for the same job. This does not change other model assignments or bypass consent.

@@ -4,7 +4,7 @@ description: "Trigger: Resolve or resume a GitHub issue end to end by number, ow
 license: "All rights reserved"
 metadata:
   author: juanikitro
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 ## Activation Contract
@@ -17,6 +17,7 @@ Use for delegated resolution, not triage alone. Honor narrower requests, includi
 - Separate authority for local work, tracker writes, publication, closing, merging and deployment. Never infer one from another.
 
 ## Decision Gates
+- If `gpt-6.1-luna` is unavailable for a permitted delegation, always substitute `gpt-6-luna` without asking. Preserve role, reasoning effort and scope. Never substitute for a consent denial, quota limit or policy restriction. If both are unavailable, follow host degradation rules.
 Investigate uncertainty first. Choose reversible details yourself. Continue all authorized work without plan checkpoints. Stop affected work for a real blocker, permission boundary or consequential product trade-off; ask only for the missing decision with evidence and impact.
 
 ## Execution Steps
